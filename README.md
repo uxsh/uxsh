@@ -2,8 +2,8 @@
 
 # `shubham`
 
-**BTech IT '28**  
-Full-Stack • GIS • ML
+**BTech IT Undergrad**  
+live • love • laugh
 
 ---
 </div>
