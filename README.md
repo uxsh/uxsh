@@ -1,6 +1,6 @@
 <div align="center">
 
-# `shubham`
+# `Shubham`
 
 **BTech IT Undergrad**  
 live • love • laugh
