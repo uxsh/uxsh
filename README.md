@@ -1,6 +1,6 @@
 <div align="center">
 
-# `shubham.`
+# `shubham`
 
 **BTech IT '28**  
 Full-Stack • GIS • ML
