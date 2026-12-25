@@ -1,4 +1,4 @@
-```text
+
 shubham singh  ·  india
 ──────────────────────────────────────────
 web engineering  /  data & analytics  /  ml
