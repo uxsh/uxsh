@@ -8,7 +8,7 @@
 
 `Building things.`
 
-India · 0xshubhamsingh@gmail.com
+India · 0xshubhamsingh[@]gmail.com
 
 <br />
 
