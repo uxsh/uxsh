@@ -4,11 +4,11 @@
 
 <div align="center">
 
-# Shubham
+# Shubham Singh
 
 `Building things.`
 
-<sub>India · <a href="mailto:0xshubhamsingh@gmail.com">0xshubhamsingh@gmail.com</a></sub>
+<sub>India · 0xshubhamsingh@gmail.com</sub>
 
 <br />
 
