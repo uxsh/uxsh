@@ -1,5 +1,7 @@
 <p align="center">
-  <img src="./clip.gif" alt="Hero banner" width="100%" />
+  <a href="https://github.com/uxsh">
+    <img src="./clip.gif" alt="Hero banner" width="100%" />
+  </a>
 </p>
 
 <div align="center">
